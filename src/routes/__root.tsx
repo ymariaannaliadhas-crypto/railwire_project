@@ -18,6 +18,8 @@ import { reportAppError } from "../lib/error-reporting";
 import { Header } from "../components/railwire/Header";
 import { Footer } from "../components/railwire/Sections";
 
+const GA_MEASUREMENT_ID = "G-FPQE0H37PF";
+
 function NotFoundComponent() {
   const { t } = useTranslation();
   return (
@@ -127,10 +129,23 @@ export const Route = createRootRouteWithContext<{
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  const gaInitScript = GA_MEASUREMENT_ID
+    ? `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config',${JSON.stringify(GA_MEASUREMENT_ID)},{cookie_flags:'SameSite=Lax;Secure',cookie_domain:window.location.hostname});`
+    : "";
+
   return (
     <html lang={i18n.language.startsWith("hi") ? "hi" : "en"}>
       <head>
         <HeadContent />
+        {GA_MEASUREMENT_ID ? (
+          <>
+            <script
+              async
+              src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_MEASUREMENT_ID)}`}
+            />
+            <script dangerouslySetInnerHTML={{ __html: gaInitScript }} />
+          </>
+        ) : null}
       </head>
       <body>
         {children}
