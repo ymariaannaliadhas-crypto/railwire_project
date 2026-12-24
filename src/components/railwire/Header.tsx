@@ -77,6 +77,8 @@ export function Header() {
 
             {/* Language Selector */}
             <select
+              id="language-select-desktop"
+              name="language"
               value={i18n.language.startsWith("hi") ? "hi" : "en"}
               onChange={(e) => handleLanguageChange(e.target.value)}
               aria-label="Select language"
@@ -115,6 +117,8 @@ export function Header() {
             </svg>
           </a>
           <select
+            id="language-select-mobile"
+            name="language"
             value={i18n.language.startsWith("hi") ? "hi" : "en"}
             onChange={(e) => handleLanguageChange(e.target.value)}
             aria-label="Select language"
@@ -444,6 +448,9 @@ export function Header() {
 
             <h3 className="mb-4 text-lg font-medium text-gray-800">{t("selectState")}</h3>
             <select
+              id="new-connection-state"
+              name="state"
+              aria-label={t("selectState")}
               value={selectedState}
               onChange={(e) => setSelectedState(e.target.value)}
               className="w-full rounded-md border border-gray-300 bg-white px-4 py-3 text-gray-700 outline-none focus:border-[#1db8fa] focus:ring-1 focus:ring-[#1db8fa]"
@@ -521,6 +528,9 @@ export function Header() {
             <h3 className="mb-4 text-lg font-medium text-gray-800">{t("selectState")}</h3>
 
             <select
+              id="header-subscriber-state"
+              name="subscriberState"
+              aria-label={t("selectState")}
               value={subscriberState}
               onChange={(e) => setSubscriberState(e.target.value)}
               className="w-full rounded-md border border-gray-300 bg-white px-4 py-3 text-gray-700 outline-none focus:border-[#1db8fa] focus:ring-1 focus:ring-[#1db8fa]"

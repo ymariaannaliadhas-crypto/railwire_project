@@ -129,22 +129,15 @@ export const Route = createRootRouteWithContext<{
 });
 
 function RootShell({ children }: { children: ReactNode }) {
-  const gaInitScript = GA_MEASUREMENT_ID
-    ? `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config',${JSON.stringify(GA_MEASUREMENT_ID)},{cookie_flags:'SameSite=Lax;Secure',cookie_domain:window.location.hostname});`
-    : "";
-
   return (
     <html lang={i18n.language.startsWith("hi") ? "hi" : "en"}>
       <head>
         <HeadContent />
         {GA_MEASUREMENT_ID ? (
-          <>
-            <script
-              async
-              src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_MEASUREMENT_ID)}`}
-            />
-            <script dangerouslySetInnerHTML={{ __html: gaInitScript }} />
-          </>
+          <script
+            async
+            src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_MEASUREMENT_ID)}`}
+          />
         ) : null}
       </head>
       <body>
@@ -157,6 +150,29 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+
+  useEffect(() => {
+    if (!GA_MEASUREMENT_ID) return;
+    const win = window as Window & {
+      dataLayer?: unknown[];
+      gtag?: (...args: unknown[]) => void;
+    };
+    win.dataLayer = win.dataLayer || [];
+    function gtag(..._args: unknown[]) {
+      // gtag.js expects an Arguments object rather than a plain Array
+      win.dataLayer!.push(arguments);
+    }
+    win.gtag = gtag;
+    const isHttps = window.location.protocol === "https:";
+    const isLocalhost =
+      window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1";
+
+    gtag("js", new Date());
+    gtag("config", GA_MEASUREMENT_ID, {
+      cookie_flags: isHttps ? "SameSite=Lax;Secure" : "SameSite=Lax",
+      cookie_domain: isLocalhost ? "none" : window.location.hostname,
+    });
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>

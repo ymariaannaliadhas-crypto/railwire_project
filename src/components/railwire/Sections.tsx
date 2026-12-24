@@ -163,6 +163,9 @@ export function PortalCards() {
             <h3 className="mb-4 text-lg font-medium text-gray-800">{t("selectState")}</h3>
 
             <select
+              id="hero-subscriber-state"
+              name="subscriberState"
+              aria-label={t("selectState")}
               value={subscriberState}
               onChange={(e) => setSubscriberState(e.target.value)}
               className="w-full rounded-md border border-gray-300 bg-white px-4 py-3 text-gray-700 outline-none focus:border-[#1db8fa] focus:ring-1 focus:ring-[#1db8fa]"
@@ -558,6 +561,9 @@ export function SearchPlans() {
             </h2>
             <p className="mx-auto mt-4 max-w-md text-muted-foreground">{t("searchPlans.text")}</p>
             <select
+              id="search-plans-state"
+              name="state"
+              aria-label={t("selectState")}
               value={state}
               onChange={(e) => setState(e.target.value)}
               className="mx-auto mt-8 block w-full max-w-md rounded-xl border-2 border-border bg-card px-5 py-4 text-ink"
