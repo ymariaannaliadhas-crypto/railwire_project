@@ -245,7 +245,6 @@ export function Header() {
                         ["subscriber", "#"],
                         ["ANPs", "/anps"],
                         ["AGNPs", "/agnps"],
-                        ["MSPs", "/msp"],
                       ].map(([l, h]) =>
                         l === "subscriber" ? (
                           <button
@@ -262,7 +261,7 @@ export function Header() {
                         ) : (
                           <Link
                             key={l}
-                            to={h as "/anps" | "/agnps" | "/msp"}
+                            to={h as "/anps" | "/agnps"}
                             className="block rounded-md px-4 py-2 text-sm text-gray-700 transition hover:bg-gray-100 hover:text-[#1db8fa]"
                           >
                             {l}
@@ -389,7 +388,6 @@ export function Header() {
                       ["subscriber", "#"],
                       ["ANPs", "/anps"],
                       ["AGNPs", "/agnps"],
-                      ["MSPs", "/msp"],
                     ].map(([l, h]) =>
                       l === "subscriber" ? (
                         <button
@@ -406,7 +404,7 @@ export function Header() {
                       ) : (
                         <Link
                           key={l}
-                          to={h as "/anps" | "/agnps" | "/msp"}
+                          to={h as "/anps" | "/agnps"}
                           className="block rounded-md px-4 py-2 text-sm text-gray-700 transition hover:bg-gray-100 hover:text-[#1db8fa]"
                         >
                           {l}

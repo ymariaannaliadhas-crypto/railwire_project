@@ -11,31 +11,31 @@ function AchieversPage() {
 
   const partners = [
     ["Andhra Pradesh", "NIHARIKA CABLE VISION NETWORK - KAVALI, NELLORE"],
-    ["Assam", "GLOBAL KONNEKT"],
-    ["Bihar", "Mohammad Azhar Jamal"],
+    ["Assam", "SHREE JAGANNATH COMMUNICATION"],
+    ["Bihar", "S R Digital Equipments"],
     ["Chhattisgarh", "GLOBAL SALES & SERVICES"],
     ["Delhi", "M/s DDC CATV Network Private Limited"],
-    ["Gujarat", "Chandra Mauli Electronics"],
+    ["Gujarat", "KANAN ENTERPRISE 2"],
     ["Haryana", "Vijay Networking"],
-    ["Jharkhand", "Aditya Enterprises"],
+    ["Jharkhand", "EASY COMMUNICATION"],
     ["Karnataka", "DWARAKA CABLE & INTERNET SERVICES"],
-    ["Kerala", "KOLLAM-HI TECH CABLE VISION"],
-    ["Maharashtra", "M/s Lakhdatar Digital Network"],
-    ["Madhya Pradesh", "SANSKRITI IT CONSULTANCY SERVICE AND SOLUTION COMPANY/ Patharia, Damoh"],
+    ["Kerala", "Idukki Vision Adimaly"],
+    ["Maharashtra", "M/S JAYESH INTERNET AND CABLE SERVICE"],
+    ["Madhya Pradesh", "Raj Broadband Network/ Kotma-1"],
     ["Odisha", "M/S SAHOO ENTERPRISES"],
-    ["Punjab", "M/s Sambyal Electronics, Unchi Bassi"],
-    ["Puducherry", "Kalaivani Sat Vision and Internet Services - Kuchipalayam"],
+    ["Punjab", "M/s Harman Enterprises, Romana Albel Singh"],
+    ["Puducherry", "Andavar Groups - Karikal"],
     ["Rajasthan", "GIGA T CYBER NET"],
     ["Tamil Nadu", "DIGITAL MAGIC TECHNOLOGIES PRIVATE LIMITED"],
-    ["Uttar Pradesh", "Anshi Enterprises"],
-    ["Uttar Pradesh East", "M/s Digital Fibernet (Shakti Nagar/SKTN)"],
-    ["West Bengal", "BASAK TELECOM PRIVATE LIMITED"],
+    ["Uttar Pradesh", "Dolphin Communication Solution"],
+    ["Uttar Pradesh East", "MS-O Internet Services Utraitia (UTR)"],
+    ["West Bengal", "Teraband Network Private Limited"],
     ["Telangana", "SAI CITI CABLE NETWORK - CHOULAMADDI"],
-    ["Manipur, Nagaland and Arunachal Pradesh", "BLOOM INFRASTRUCTURE"],
+    ["Manipur, Nagaland and Arunachal Pradesh", "OS ENTERPRISES"],
     ["Himachal Pradesh", "A.K. Cable Wifi Network"],
-    ["Jammu and Kashmir", "Jasrotia Cable Network"],
+    ["Jammu and Kashmir", "M/S R.K Computer Services"],
     ["Mizoram, Meghalaya and Tripura", "TERABAND NETWORK PVT LTD"],
-    ["Lakshadweep", "Seanet Communication"],
+    ["Lakshadweep", "TECHSHAS ENTERPRISES LLP"],
   ];
 
   return (
@@ -123,7 +123,7 @@ function AchieversPage() {
             <p className="text-lg leading-relaxed text-[#526071]">
               {t("hero.achiever.text", {
                 defaultValue:
-                  "Connected 360+ new customers and delivered exceptional service this month.",
+                  "Connected 2,990+ new customers and delivered exceptional service this month.",
               })}
             </p>
           </div>

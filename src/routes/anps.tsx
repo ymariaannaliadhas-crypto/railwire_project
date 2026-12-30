@@ -39,12 +39,22 @@ function ANPsPage() {
               })}
             </h2>
 
-            <a
-              href="https://crm.railwire.co.in/Portalcntl/rlwr_apply_online_partner"
-              className="rounded bg-[#00b8ef] px-6 py-2 text-sm font-semibold text-white shadow transition hover:bg-sky-600"
-            >
-              {t("anpPage.applyBtn", { defaultValue: "Apply For ANP" })}
-            </a>
+            <div className="flex flex-wrap items-center justify-center gap-4">
+              <a
+                href="https://crm.railwire.co.in/Portalcntl/rlwr_apply_online_partner"
+                className="rounded bg-[#00b8ef] px-6 py-2 text-sm font-semibold text-white shadow transition hover:bg-sky-600"
+              >
+                {t("anpPage.applyBtn", { defaultValue: "Apply For ANP" })}
+              </a>
+
+              <div className="rounded-lg bg-white p-1.5 shadow-md">
+                <img
+                  src={img("anp-apply-qr.jpg")}
+                  alt="Scan to Apply for ANP"
+                  className="h-20 w-20 object-contain"
+                />
+              </div>
+            </div>
           </div>
 
           {/* RIGHT CONTENT */}
@@ -61,16 +71,6 @@ function ANPsPage() {
             </p>
           </div>
         </div>
-      </section>
-
-      {/* DESCRIPTION */}
-      <section className="bg-white px-6 py-7 text-center">
-        <h2 className="mx-auto max-w-[650px] text-xl font-bold leading-6 text-[#0b2c78] md:text-2xl">
-          {t("anpPage.definition", {
-            defaultValue:
-              "A RailWire ANP is a Local Cable Operator with at least 50 active cable subscribers on optical fibre, co-axial cable or wireless connectivity.",
-          })}
-        </h2>
       </section>
 
       {/* LIGHT BLUE CONTENT AREA */}

@@ -149,7 +149,7 @@ function AchieverSlide() {
   const achieverName = t("hero.achiever.name") || "DIGITAL MAGIC TECHNOLOGIES PRIVATE LIMITED";
   const achieverText =
     t("hero.achiever.text") ||
-    "Connected 360+ new customers and delivered exceptional service this month.";
+    "Connected 2,990+ new customers and delivered exceptional service this month.";
 
   return (
     <div className="relative grid h-full min-h-[640px] items-center gap-6 px-8 py-12 md:px-12 lg:grid-cols-2">

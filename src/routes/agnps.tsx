@@ -187,15 +187,8 @@ function AgnpsPage() {
       </section>
 
       {/* MSP section */}
-      <section className="px-6 py-12 md:px-14">
+      <section id="msp-services" className="px-6 py-12 md:px-14">
         <div className="mx-auto max-w-6xl">
-          <h2 id="msp-services" className="mx-auto max-w-3xl text-center text-xl font-bold">
-            {t("mspPage.eligibility", {
-              defaultValue:
-                "A RailWire MSP is a company with at least INR 20 Crore turn over and able to execute various services on behalf of RailTel",
-            })}
-          </h2>
-
           <img
             src={img("msp.png")}
             alt="Managed Service Provider (MSP)"
@@ -243,15 +236,8 @@ function AgnpsPage() {
       </section>
 
       {/* ANP section */}
-      <section className="bg-gray-300 px-6 py-12 md:px-14">
+      <section id="anp-services" className="bg-gray-300 px-6 py-12 md:px-14">
         <div className="mx-auto max-w-6xl">
-          <h2 id="anp-services" className="mx-auto max-w-3xl text-center text-xl font-bold">
-            {t("anpPage.definition", {
-              defaultValue:
-                "A RailWire ANP is a Local Cable Operator with at least 50 active cable subscribers on optical fibre, co-axial cable or wireless connectivity.",
-            })}
-          </h2>
-
           <img
             src={img("anp.png")}
             alt="Access Network Provider (ANP)"

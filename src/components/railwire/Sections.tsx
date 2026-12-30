@@ -66,7 +66,6 @@ export function PortalCards() {
   const items = [
     { t: "ANPs", img: img("2026/03/anp.jpg"), h: "/anps" },
     { t: "AGNPs", img: img("2026/03/agnp-e1774474470606.jpg"), h: "/agnps" },
-    { t: "MSPs", img: img("2026/03/msp-e1774474512109.jpg"), h: "/msp" },
     { t: "Subscribers", img: img("2026/03/26888-e1774474584622.jpg"), h: "#" },
   ];
 
@@ -99,8 +98,8 @@ export function PortalCards() {
 
   return (
     <>
-      <section className="mx-auto max-w-[1300px] px-4 py-16">
-        <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
+      <section className="mx-auto max-w-[1300px] px-4 py-12">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
           {items.map((it, n) => (
             <Reveal key={it.t} delay={n * 0.1}>
               {it.t === "Subscribers" ? (
@@ -116,10 +115,10 @@ export function PortalCards() {
                     <img
                       src={it.img}
                       alt={it.t}
-                      className="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-110"
+                      className="h-44 w-full object-cover transition duration-700 group-hover:scale-110"
                     />
                   </div>
-                  <h3 className="py-4 font-display text-xl font-semibold text-ink group-hover:text-primary">
+                  <h3 className="py-3 font-display text-lg font-semibold text-ink group-hover:text-primary">
                     {t("subscriber")}
                   </h3>
                 </button>
@@ -132,10 +131,10 @@ export function PortalCards() {
                     <img
                       src={it.img}
                       alt={it.t}
-                      className="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-110"
+                      className="h-44 w-full object-cover transition duration-700 group-hover:scale-110"
                     />
                   </div>
-                  <h3 className="py-4 font-display text-xl font-semibold text-ink group-hover:text-primary">
+                  <h3 className="py-3 font-display text-lg font-semibold text-ink group-hover:text-primary">
                     {it.t}
                   </h3>
                 </a>
@@ -1022,7 +1021,7 @@ export function Blogs() {
                     <img
                       src={b.img}
                       alt={title}
-                      className="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-110"
+                      className="h-44 w-full object-cover transition duration-700 group-hover:scale-110"
                     />
                     <span className="absolute left-5 top-0 bg-primary px-3 py-1 font-display font-semibold text-primary-foreground">
                       {b.d}
